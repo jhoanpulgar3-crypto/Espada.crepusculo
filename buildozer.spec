@@ -6,7 +6,7 @@ package.domain = org.jhoan
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas
 version = 1.0
-requirements = python3,pygame
+requirements = python3==3.11.6,hostpython3==3.11.6,pygame
 icon.filename = %(source.dir)s/icon.png
 orientation = landscape
 fullscreen = 1
